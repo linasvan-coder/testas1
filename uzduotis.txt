@@ -1,0 +1,13 @@
+sukurti aplikaciją atitinkančią šiuos reikalavimus:
+naudoti streamlit sukurti sasajai su narsykle
+naudoti modeli gemma3:1b
+naudoti key is dokumento api_openroute.txt
+progrmama turi leisti ivesti:
+    Pasirinkus modelį, programa leis įvesti:
+Vartotojo amžių (metais)
+Vartotojo žinomas sveikatos problemas
+Kiek laiko vartotojas gali skirti mankštai per dieną
+Ko vartotojas siekia:
+Numesti svorio
+Priaugti raumenų
+Ir grąžins rekomenduojamą mankštos režimą vienai savaitei kurį vartotojas turėtų daryti kiekvienąv
